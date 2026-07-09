@@ -17,7 +17,7 @@ pub trait BinanceData: DeserializeOwned {
 
 #[derive(Clone, Debug, Deserialize)]
 pub struct SpotTrade {
-    #[serde(with = "ts_milliseconds")]
+    #[serde(with = "ts_microseconds")]
     pub time: DateTime<Utc>,
     pub price: Decimal,
     pub size: Decimal,
