@@ -1,7 +1,7 @@
 use super::{DataType, MarketType};
 use crate::util::deserialize_bool;
 use chrono::{
-    serde::ts_milliseconds,
+    serde::{ts_milliseconds, ts_microseconds},
     DateTime,
     Utc,
 };
